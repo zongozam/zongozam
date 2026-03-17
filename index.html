@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ZONGO Arias - Portfolio</title>
+  <link rel="stylesheet" href="icons/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="container">
+      <div class="logo">A.Z</div>
+      
+      <ul class="nav-links">
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#projets">Projets</a></li>
+        <li><a href="#competences">Compétences</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="theme-toggle" onclick="toggleTheme()"><i class="bi bi-moon-fill"></i></button>
+    </div>
+  </nav>
+
+  <!-- Section Accueil -->
+  <section id="accueil" class="hero">
+    <div class="container">
+      <div><img src="profil.jpg"></div>
+      <div class="hero-content">
+        <h1 class="fade-in">Bonjour, je suis <span class="highlight">ZONGO Arias</span></h1>
+        <p class="subtitle fade-in-delay"> Étudiant en Informatique Licence 3</p>
+        <p class="description fade-in-delay-2"> Passionné par les technologies et l’innovation.
+Je m’intéresse particulièrement à la cybersécurité, au développement web et au génie logiciel.
+Au cours de ma formation, j’ai acquis des compétences en développement d’applications web avec Laravel et Livewire.
+Je travaille également à renforcer mes connaissances en sécurité des systèmes et des réseaux.
+Curieux et rigoureux, j’aime concevoir des solutions numériques utiles, performantes et sécurisées.
+Mon objectif est de bâtir une carrière internationale en cybersécurité et de contribuer à la protection des systèmes informatiques.
+</p>
+        <div class="cta-buttons fade-in-delay-3">
+          <a href="#projets" class="btn btn-primary">Voir mes projets</a>
+          <a href="#contact" class="btn btn-secondary">Me contacter</a>
+          <a href="cv" class="btn btn-primary">mon CV</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section Projets -->
+  <section id="projets" class="projects">
+    <div class="container">
+      <h2 class="section-title">Mes Projets</h2>
+      <div class="projects-grid">
+        <!-- Projet 1 -->
+        <div class="project-card">
+          <div class="project-icon"><i class="bi bi-laptop"></i></div>
+          <h3>Motel</h3>
+          <p class="project-description">
+            Un site web responsive créé pour une hotel.
+            Développé avec HTML, CSS et JavaScript.
+          </p>
+          <div class="project-tags">
+            <span class="tag"> HTML</span>
+            <span class="tag"> CSS</span>
+            <span class="tag"> JavaScript</span>
+          </div>
+        </div>
+
+        <!-- Projet 2 -->
+        <div class="project-card">
+          <div class="project-icon"><i class="bi bi-controller"></i></div>
+          <h3>Classeur</h3>
+          <p class="project-description">
+             Un jeu simple en Python réalisé lors d'un cours.
+            
+          </p>
+          <div class="project-tags">
+            <span class="tag"> Python</span>
+            <span class="tag"> Pygame</span>
+          </div>
+        </div>
+
+        <!-- Projet 3 -->
+        <div class="project-card">
+          <div class="project-icon"><i class="bi bi-phone"></i></div>
+          <h3>immobilier</h3>
+          <p class="project-description">
+            Application de gestion d'Immobilier.
+            Projet académique de fin de semestre.
+          </p>
+          <div class="project-tags">
+            <span class="tag"> PHP</span>
+            <span class="tag"> HTML</span>
+            <span class="tag"> CSS</span>
+            <span class="tag"> SQL</span>
+            <span class="tag"> JavaScript</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section Compétences -->
+  <section id="competences" class="skills">
+    <div class="container">
+      <h2 class="section-title">Compétences</h2>
+      <div class="skills-grid">
+        <!-- Compétence 1 -->
+        <div class="skill-card">
+          <div class="skill-icon"><i class="bi bi-globe"></i></div>
+          <h3> Développement Web</h3>
+          <p> PHP,SQL,HTML, CSS, JavaScript, Laravel,création de sites responsive</p>
+          <div class="skill-level">
+            <div class="skill-bar" style="width: [%]%"></div>
+          </div>
+        </div>
+
+        <!-- Compétence 2 -->
+        <div class="skill-card">
+          <div class="skill-icon"><i class="bi bi-code-slash"></i></div>
+          <h3> Programmation</h3>
+          <p> c,c++,c#,Python, Java, résolution de problèmes algorithmiques]</p>
+          <div class="skill-level">
+              <div class="skill-bar" style="width: [%]%"></div>
+          </div>
+        </div>
+
+        <!-- Compétence 3 -->
+        <div class="skill-card">
+          <div class="skill-icon"><i class="bi bi-tools"></i></div>
+          <h3> Outils</h3>
+          <p> Git/GitHub, VS Code,pencil terminal Linux</p>
+          <div class="skill-level">
+            <div class="skill-bar" style="width: [%]%"></div>
+          </div>
+        </div>
+
+        <!-- Compétence 4 -->
+        <div class="skill-card">
+          <div class="skill-icon"><i class="bi bi-people"></i></div>
+          <h3> Soft Skills</h3>
+          <p> Travail d'équipe, communication, gestion de projet</p>
+          <div class="skill-level">
+            <div class="skill-bar" style="width: [%]%"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section Contact -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <h2 class="section-title">Contactez-moi</h2>
+      <p class="contact-intro">
+        N'hésitez pas à me contacter pour toute opportunité ou collaboration !
+      </p>
+      <div class="contact-info">
+        <div class="contact-item">
+          <span class="contact-icon"><i class="bi bi-envelope"></i></span>
+          <a href="zongoarias@gmail.com">zongoarias@gmail.com</a>
+        </div>
+        <div class="contact-item">
+          <span class="contact-icon"><i class="bi bi-linkedin"></i></span>
+          <a href=" https://bf.linkedin.com/in/arias-zongo-497957350" target="_blank">LinkedIn</a>
+        </div>
+        <div class="contact-item">
+          <span class="contact-icon"><i class="bi bi-github"></i></span>
+          <a href="https://github.com/zongozam" target="_blank">GitHub</a>
+        </div>
+        <div class="contact-item">
+          <span class="contact-icon"><i class="bi bi-envelope"></i></span>
+          <a href="https://wa.me/22657113725" target="_blank">
+     WhatsApp
+</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 ZONGO Arias. Tous droits réservés.</p>
+      <p>Fait avec <i class="bi bi-heart-fill"></i> Vs code et Git/GitHub</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
